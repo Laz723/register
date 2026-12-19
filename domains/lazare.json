@@ -1,9 +1,11 @@
 {
   "owner": {
-    "username": "Laz723",
-    "email": "lazaregnahouame7@gmail.com"
+    "username": "Laz723"
   },
   "records": {
-    "CNAME": "portf-tau-ruby.vercel.app"
+    "CNAME": "portf-tau-ruby.vercel.app",
+    "TXT": {
+      "_vercel": "vc-domain-verify=lazare.is-a.dev,90d2e232466e69f06829"
+    }
   }
 }
